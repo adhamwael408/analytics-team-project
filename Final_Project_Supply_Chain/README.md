@@ -24,13 +24,12 @@ DEPI Round 5 graduation project. Supervisor: Dr. Sarah Abdelmoaty.
 ```
 Final_Project_Supply_Chain/
 ├── README.md        this file
-├── Database/        SQL Server work: SupplyChainDB_SQL_Scripts.sql, star schema, ERD, data quality checks, views
-├── Python/          03_Python_Data_Cleaning/ (cleaning_fixed.py, raw_data/, clean_data/) and 04_EDA/ (EDA_Analysis.ipynb, charts/)
-├── PowerBI/         the .pbix dashboard file and a README explaining the pages and measures
-├── Data/            the raw and cleaned CSV files used in the project
-├── Documentation/   the final report, the presentation and the booklet
-└── Screenshots/     images of the build steps and the dashboard pages
+├── Database/        SQL Server work: SupplyChainDB_SQL_Scripts.sql, README, ERD, data quality checks, views
+├── Python/          03_Python_Data_Cleaning/ (cleaning_fixed.py, Cleaning_Documentation.md, raw_data/, clean_data/, manual_additions/) and 04_EDA/ (EDA_Analysis.ipynb, charts/)
+└── PowerBI/         the .pbix dashboard file, a README explaining the pages and measures, and screenshots of the seven pages
 ```
+
+The final report, the presentation and the booklet are submitted with the project and linked from the booklet; they are not stored in this repository.
 
 ## Results
 
